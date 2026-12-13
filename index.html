@@ -125,6 +125,7 @@
 }
 </script>
 
+<link rel="preload" as="image" href="/images/operations/aerial-landscape.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
@@ -251,7 +252,7 @@
     background-image:
       linear-gradient(180deg, rgba(7,24,14,0.5) 0%, rgba(7,24,14,0.4) 40%, rgba(7,24,14,0.55) 70%, rgba(7,24,14,0.82) 100%),
       linear-gradient(100deg, rgba(7,24,14,0.7) 0%, rgba(7,24,14,0.3) 42%, rgba(7,24,14,0.05) 65%),
-      url('images/operations/aerial-landscape.jpg');
+      url('/images/operations/aerial-landscape.jpg');
     background-size: cover; background-position: center 65%;
   }
   .hero .wrap{ position:relative; z-index:2; }
@@ -467,9 +468,24 @@
   }
   @media (max-width: 1060px){ .hamburger{ display:inline-flex; } .nav-cta{ display:none; } }
 </style>
+
+<style>
+  /* ---- Dec 2026 upgrade: mobile + a11y fixes ---- */
+  .form-field input, .form-field select, .form-field textarea{ font-size:16px; } /* stops iOS zoom-on-focus */
+  .footer-col a{ padding:6px 0; margin-bottom:6px; }
+  .crumbs a{ display:inline-block; padding:10px 0; }
+  .people-email, .sol-link{ padding:8px 0; }
+  .skip-link{ position:absolute; left:-9999px; top:8px; z-index:100; background:var(--lime); color:var(--forest); padding:12px 18px; border-radius:999px; font-weight:700; }
+  .skip-link:focus{ left:12px; }
+  .photo-band{ margin:36px 0 0; border-radius:20px; overflow:hidden; aspect-ratio:21/8; background:var(--bg-2); }
+  .photo-band img{ width:100%; height:100%; object-fit:cover; display:block; }
+  @media(max-width:700px){ .photo-band{ aspect-ratio:4/3; } }
+  .people-more{ margin-top:28px; }
+</style>
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
 <header id="site-header">
   <nav>
     <div class="logo"><span class="mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="22" height="22"><rect width="32" height="32" rx="7" fill="#10221B"/><svg x="5" y="8.6" width="22" height="14.76" viewBox="0 0 395 265"><g transform="translate(0.000000,265.000000) scale(0.100000,-0.100000)"
@@ -488,8 +504,8 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
     <div class="navlinks">
       <a href="/third-party-power-tamil-nadu/">Third-party power</a>
       <a href="/group-captive-power-tamil-nadu/">Group captive</a>
-      <a href="#ground">On the ground</a>
-      <a href="#people">People</a>
+      <a href="/about/">About</a>
+      <a href="/blog/">Blog</a>
       <a href="#contact">Contact</a>
     </div>
     <a href="#enquiry-form" class="nav-cta" data-analytics="nav_check_eligibility_click">Check your eligibility</a>
@@ -502,8 +518,8 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
 <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
   <a href="/third-party-power-tamil-nadu/">Third-party power</a>
   <a href="/group-captive-power-tamil-nadu/">Group captive</a>
-  <a href="#ground">On the ground</a>
-  <a href="#people">People</a>
+  <a href="/about/">About</a>
+  <a href="/blog/">Blog</a>
   <a href="#contact">Contact</a>
   <a href="#enquiry-form" class="mobile-menu-cta" data-analytics="nav_check_eligibility_click">Check your eligibility</a>
 </div>
@@ -617,7 +633,7 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
         </div>
         <div class="compliance-item">
           <span class="compliance-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span>
-          <span>Carbon credit potential via CP2, VCUs <span class="gloss">(Verified Carbon Units)</span>, and I-RECs <span class="gloss">(International Renewable Energy Certificates)</span></span>
+          <span>Carbon credit potential via VCUs <span class="gloss">(Verified Carbon Units)</span>, and I-RECs <span class="gloss">(International Renewable Energy Certificates)</span></span>
         </div>
         <div class="compliance-item">
           <span class="compliance-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span>
@@ -693,7 +709,7 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
       </figure>
       <figure class="op-card">
         <img src="images/operations/dusk-silhouette.jpg" alt="Wind turbines silhouetted at dusk" loading="lazy">
-        <figcaption>Clean energy, around the clock</figcaption>
+        <figcaption>Turbines at dusk</figcaption>
       </figure>
       <figure class="op-card">
         <img src="images/operations/hills-lake-sunset.jpg" alt="Wind turbine against green hills and a lake at sunset" loading="lazy">
@@ -736,6 +752,7 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
         <a href="mailto:tharun@thirusynergy.com" class="people-email">tharun@thirusynergy.com ↗</a>
       </div>
     </div>
+    <div class="people-more"><a href="/about/" class="btn-dark" data-analytics="people_about_click">More about us ↗</a></div>
   </div>
 </section>
 
@@ -836,10 +853,11 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
       <div class="footer-cols">
         <div class="footer-col">
           <h3>Company</h3>
-          <a href="#picture">The bigger picture</a>
-          <a href="#solutions">Energy solutions</a>
+          <a href="/about/">About us</a>
+          <a href="/blog/">Blog</a>
           <a href="#ground">On the ground</a>
-          <a href="#people">People</a>
+          <a href="/third-party-power-tamil-nadu/">Third-party power</a>
+          <a href="/group-captive-power-tamil-nadu/">Group captive</a>
         </div>
         <div class="footer-col">
           <h3>Work with us</h3>
@@ -971,7 +989,7 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
         });
         if (response.ok) {
           statusEl.className = 'form-status success';
-          statusEl.textContent = 'Thanks — your enquiry is in. A director will get back to you directly.';
+          statusEl.textContent = 'Thanks — your enquiry is in. We will get back to you shortly.';
           quoteForm.reset();
           quoteForm.hidden = true;
           if (typeof window.gtag === 'function') {
