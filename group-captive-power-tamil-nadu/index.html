@@ -149,7 +149,7 @@
     background-image:
       linear-gradient(180deg, rgba(7,24,14,0.5) 0%, rgba(7,24,14,0.4) 40%, rgba(7,24,14,0.55) 70%, rgba(7,24,14,0.82) 100%),
       linear-gradient(100deg, rgba(7,24,14,0.7) 0%, rgba(7,24,14,0.3) 42%, rgba(7,24,14,0.05) 65%),
-      url('images/operations/aerial-landscape.jpg');
+      url('/images/operations/aerial-landscape.jpg');
     background-size: cover; background-position: center 65%;
   }
   .hero .wrap{ position:relative; z-index:2; }
@@ -422,8 +422,23 @@
   .legal .meta{ font-size:0.9rem; color:var(--ink-faint); }
 </style>
 
+
+<style>
+  /* ---- Dec 2026 upgrade: mobile + a11y fixes ---- */
+  .form-field input, .form-field select, .form-field textarea{ font-size:16px; } /* stops iOS zoom-on-focus */
+  .footer-col a{ padding:6px 0; margin-bottom:6px; }
+  .crumbs a{ display:inline-block; padding:10px 0; }
+  .people-email, .sol-link{ padding:8px 0; }
+  .skip-link{ position:absolute; left:-9999px; top:8px; z-index:100; background:var(--lime); color:var(--forest); padding:12px 18px; border-radius:999px; font-weight:700; }
+  .skip-link:focus{ left:12px; }
+  .photo-band{ margin:36px 0 0; border-radius:20px; overflow:hidden; aspect-ratio:21/8; background:var(--bg-2); }
+  .photo-band img{ width:100%; height:100%; object-fit:cover; display:block; }
+  @media(max-width:700px){ .photo-band{ aspect-ratio:4/3; } }
+  .people-more{ margin-top:28px; }
+</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header id="site-header">
   <nav>
     <a href="/" class="logo" style="color:inherit;"><span class="mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="22" height="22"><rect width="32" height="32" rx="7" fill="#10221B"/><svg x="5" y="8.6" width="22" height="14.76" viewBox="0 0 395 265"><g transform="translate(0.000000,265.000000) scale(0.100000,-0.100000)"
@@ -441,9 +456,9 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
 -68 17 -625 16 -496 0 -624 -3 -681 -15z"/></g></svg></svg></span>Thiru Synergy</a>
     <div class="navlinks">
       <a href="/third-party-power-tamil-nadu/">Third-party power</a>
-      <a href="/group-captive-power-tamil-nadu/" style="color:var(--ink-dim);">Group captive</a>
-      <a href="/#ground">On the ground</a>
-      <a href="/#people">People</a>
+      <a href="/group-captive-power-tamil-nadu/" aria-current="page" style="color:var(--ink-dim);">Group captive</a>
+      <a href="/about/">About</a>
+      <a href="/blog/">Blog</a>
       <a href="/#contact">Contact</a>
     </div>
     <a href="#enquiry-form" class="nav-cta" data-analytics="nav_estimate_click">Get a bill estimate</a>
@@ -455,8 +470,8 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
 <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
   <a href="/third-party-power-tamil-nadu/">Third-party power</a>
   <a href="/group-captive-power-tamil-nadu/">Group captive</a>
-  <a href="/#ground">On the ground</a>
-  <a href="/#people">People</a>
+  <a href="/about/">About</a>
+  <a href="/blog/">Blog</a>
   <a href="/#contact">Contact</a>
   <a href="#enquiry-form" class="mobile-menu-cta" data-analytics="nav_estimate_click">Get a bill estimate</a>
 </div>
@@ -555,7 +570,7 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
       <div class="benefit"><span class="ck"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span><div><strong>A real stake in the project.</strong> You hold the qualifying equity stake the rules require in the generating company that supplies you &mdash; structured and handled for you.</div></div>
       <div class="benefit"><span class="ck"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span><div><strong>Straight from the generator.</strong> We generate and sell our own wind power, and offer equity in it directly.</div></div>
       <div class="benefit"><span class="ck"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span><div><strong>95% fleet availability.</strong> Our Tamil Nadu wind fleet runs at 95% availability &mdash; dependable generation behind your stake.</div></div>
-      <div class="benefit"><span class="ck"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span><div><strong>A member of the industry.</strong> Thiru Synergy is a member of the Indian Wind Power Association, with named, accountable directors.</div></div>
+      <div class="benefit"><span class="ck"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5 L5 9 L10 3"/></svg></span><div><strong>A member of the industry.</strong> Thiru Synergy is a member of the Indian Wind Power Association, with named, accountable directors &mdash; see our <a href="/about/" style="text-decoration:underline;">About page</a>.</div></div>
     </div>
   </div>
 </section>
@@ -637,11 +652,12 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
 -68 17 -625 16 -496 0 -624 -3 -681 -15z"/></g></svg></svg></span>Thiru Synergy</a>
       <div class="footer-cols">
         <div class="footer-col">
-          <h3>Power supply</h3>
+          <h3>Company</h3>
+          <a href="/about/">About us</a>
+          <a href="/blog/">Blog</a>
+          <a href="/#ground">On the ground</a>
           <a href="/third-party-power-tamil-nadu/">Third-party power</a>
           <a href="/group-captive-power-tamil-nadu/">Group captive</a>
-          <a href="/#ground">On the ground</a>
-          <a href="/#people">People</a>
         </div>
         <div class="footer-col">
           <h3>Work with us</h3>
@@ -772,7 +788,7 @@ fill="#D1EF63" stroke="none"><path d="M1100 2540 c-542 -3 -991 -9 -997 -13 -20 -
         });
         if (response.ok) {
           statusEl.className = 'form-status success';
-          statusEl.textContent = 'Thanks — your enquiry is in. A director will get back to you directly.';
+          statusEl.textContent = 'Thanks — your enquiry is in. We will get back to you shortly.';
           quoteForm.reset();
           quoteForm.hidden = true;
           if (typeof window.gtag === 'function') {
