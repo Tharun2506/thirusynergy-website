@@ -1,6 +1,6 @@
 # Thiru Synergy Private Limited
 
-> Thiru Synergy is a renewable energy generator headquartered in Tiruppur, Tamil Nadu, India. It supplies power from its own wind turbines to HT and EHT industrial and commercial consumers across Tamil Nadu, under third-party power purchase and group captive open access.
+> Thiru Synergy is a renewable energy generator headquartered in Tiruppur, Tamil Nadu, India. It supplies power from its own wind turbines to HT and EHT industrial and commercial consumers across Tamil Nadu, through open access, under third-party power purchase and group captive power purchase.
 
 Key facts:
 - HT and EHT consumers in Tamil Nadu can buy power directly from a private generator under open access, while keeping their TNPDCL connection.
